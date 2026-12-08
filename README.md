@@ -14,6 +14,9 @@ The following articles are available in this repository:
 2. **[Asbestos Removal Coventry: When It Can Stay and When It Must Go](https://github.com/SurveysLedbury/Asbestos-Surveys-and-Removals-Worcester-Worcestershire-Ledbury-Surveys/blob/main/Asbestos-Removal-Coventry-When-It-Can-Stay-and-When-It-Must-Go.md)**  
    Explains when asbestos can be safely managed in place, when removal is needed, who can carry out the work and what the removal process involves.
 
+3. **[Asbestos Removal Coventry: Costs, Safety and Professional Removal Explained](https://github.com/SurveysLedbury/Asbestos-Surveys-and-Removals-Worcester-Worcestershire-Ledbury-Surveys/blob/main/Asbestos-Removal-Coventry-Costs-Safety-and-Professional-Removal-Explained.md)**  
+   Covers common asbestos locations, indicative removal costs, surveys, professional removal procedures and choosing a contractor.
+
 Add each new article as a separate Markdown (`.md`) file in the repository and include its title and direct GitHub file link in this list. This keeps the blog index easy to browse and maintain.
 
 ## Related Asbestos Services
@@ -37,6 +40,7 @@ Keep articles as individual Markdown files in the repository root:
 ├── README.md
 ├── Asbestos-Survey-Coventry-Which-Type-of-Survey-Does-Your-Building-Need.md
 ├── Asbestos-Removal-Coventry-When-It-Can-Stay-and-When-It-Must-Go.md
+├── Asbestos-Removal-Coventry-Costs-Safety-and-Professional-Removal-Explained.md
 └── [additional-blog-articles].md
 ```
 

@@ -20,6 +20,9 @@ The following articles are available in this repository:
 4. **[Asbestos Removal Stroud: A Complete Guide for Homeowners and Businesses](https://github.com/SurveysLedbury/Asbestos-Surveys-and-Removals-Worcester-Worcestershire-Ledbury-Surveys/blob/main/Asbestos-Removal-Stroud-A-Complete-Guide-for-Homeowners-and-Businesses.md)**  
    Explains where asbestos may be found, the importance of surveys, floor tile removal, professional safety controls and choosing an asbestos specialist in Stroud.
 
+5. **[Asbestos Testing Near Chipping Warden, Stoneleigh and Alcester](https://github.com/SurveysLedbury/Asbestos-Surveys-and-Removals-Worcester-Worcestershire-Ledbury-Surveys/blob/main/Asbestos-Testing-Near-Chipping-Warden-Stoneleigh-and-Alcester.md)**  
+   Covers asbestos testing, survey types, ongoing management and site clearances for rural and village properties in these areas.
+
 Add each new article as a separate Markdown (`.md`) file in the repository and include its title and direct GitHub file link in this list. This keeps the blog index easy to browse and maintain.
 
 ## Related Asbestos Services
@@ -46,6 +49,7 @@ Keep articles as individual Markdown files in the repository root:
 ├── Asbestos-Removal-Coventry-When-It-Can-Stay-and-When-It-Must-Go.md
 ├── Asbestos-Removal-Coventry-Costs-Safety-and-Professional-Removal-Explained.md
 ├── Asbestos-Removal-Stroud-A-Complete-Guide-for-Homeowners-and-Businesses.md
+├── Asbestos-Testing-Near-Chipping-Warden-Stoneleigh-and-Alcester.md
 └── [additional-blog-articles].md
 ```
 
